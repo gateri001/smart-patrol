@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type":"Feature","properties":{"cell_id":"A"},"geometry":{"type":"Polygon","coordinates":[[[37.300, -0.600],[37.301, -0.600],[37.301, -0.599],[37.300, -0.599],[37.300, -0.600]]]}},
+    {"type":"Feature","properties":{"cell_id":"B"},"geometry":{"type":"Polygon","coordinates":[[[37.301, -0.600],[37.302, -0.600],[37.302, -0.599],[37.301, -0.599],[37.301, -0.600]]]}},
+    {"type":"Feature","properties":{"cell_id":"C"},"geometry":{"type":"Polygon","coordinates":[[[37.302, -0.600],[37.303, -0.600],[37.303, -0.599],[37.302, -0.599],[37.302, -0.600]]]}},
+    {"type":"Feature","properties":{"cell_id":"D"},"geometry":{"type":"Polygon","coordinates":[[[37.300, -0.599],[37.301, -0.599],[37.301, -0.598],[37.300, -0.598],[37.300, -0.599]]]}},
+    {"type":"Feature","properties":{"cell_id":"E"},"geometry":{"type":"Polygon","coordinates":[[[37.301, -0.599],[37.302, -0.599],[37.302, -0.598],[37.301, -0.598],[37.301, -0.599]]]}}
+  ]
+}

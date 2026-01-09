@@ -1,0 +1,27 @@
+[
+  {
+    "cell_id":"B",
+    "eta_min":0,
+    "risk":1.0
+  },
+  {
+    "cell_id":"C",
+    "eta_min":5,
+    "risk":0.5416779133
+  },
+  {
+    "cell_id":"E",
+    "eta_min":10,
+    "risk":0.3257260663
+  },
+  {
+    "cell_id":"D",
+    "eta_min":15,
+    "risk":0.1146821638
+  },
+  {
+    "cell_id":"A",
+    "eta_min":20,
+    "risk":0.4762654844
+  }
+]
